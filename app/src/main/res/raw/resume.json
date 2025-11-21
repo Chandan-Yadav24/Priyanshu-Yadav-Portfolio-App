@@ -1,0 +1,19 @@
+{
+  "name": "Rahul Kumar",
+  "role": "Assistant Manager",
+  "phone": "+91 8739339392",
+  "email": "raghui8@gmail.com",
+  "summary": "Assistant Manager equipped with extensive experience in automotive sales management...",
+  "experience": [
+    {
+      "role": "Store Manager",
+      "company": "Guota Store",
+      "period": "09/2015 - 05/2019"
+    },
+    {
+      "role": "Store Manager",
+      "company": "Vimal Vine Shop",
+      "period": "09/2018 - 01/2022"
+    }
+  ]
+}

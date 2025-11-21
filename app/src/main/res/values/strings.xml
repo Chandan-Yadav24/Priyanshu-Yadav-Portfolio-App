@@ -1,0 +1,23 @@
+<resources>
+    <!-- App Info -->
+    <string name="app_name">Priyanshu Yadav Portfolio</string>
+
+    <!-- Profile -->
+    <string name="full_name">Priyanshu Yadav</string>
+    <string name="role">Assistant Manager</string>
+    <string name="phone">+91 – 8591731466</string>
+    <string name="email">yadavpriyanshu7272@gmail.com</string>
+
+    <!-- Summary -->
+    <string name="summary">
+        Assistant Manager equipped with extensive experience in automotive sales management.
+        Employs excellent leadership skills and multi-tasking strengths. Demonstrated ability
+        to improve store operations, increase top line sales, and reduce costs.
+    </string>
+
+    <!-- Sections -->
+    <string name="section_experience">Experience</string>
+    <string name="section_education">Education</string>
+    <string name="section_highlights">Highlights</string>
+    <string name="section_hobbies">Hobbies</string>
+</resources>
